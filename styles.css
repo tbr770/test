@@ -1,4 +1,5 @@
 /* ===================== NoorishPlan styles ===================== */
+[hidden] { display: none !important; }
 :root {
   --green: #2e7d5b;
   --green-d: #1f5a40;
